@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "Icon_Meta_Tic_Tac_Toe.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
